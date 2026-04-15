@@ -1,3 +1,5 @@
 spring:
   application:
     name: auroracommerceplatform
+  server:
+    port: 8081
